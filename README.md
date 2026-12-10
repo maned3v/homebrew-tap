@@ -3,8 +3,13 @@
 Homebrew casks by maned3v.
 
 ```bash
-brew install --cask maned3v/tap/pebblevault
+brew tap maned3v/tap
+brew trust maned3v/tap
+brew install --cask pebblevault
 ```
+
+Recent Homebrew versions load casks from third-party taps only once you trust them (`brew trust`). Updates:
+`brew upgrade --cask pebblevault`.
 
 | Cask | App |
 |---|---|
