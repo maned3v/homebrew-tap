@@ -1,6 +1,6 @@
 cask "pebblevault" do
-  version "1.0.0"
-  sha256 "cf6f058d9d4327868d7f555c5543a1842dd169ff8e2cb71be551ff053184030e"
+  version "1.0.1"
+  sha256 "0481803d5a9906f4961cee094bbc91343f5b6bbc2199dfc474fbb89b9d8989af"
 
   url "https://github.com/maned3v/pebblevault-releases/releases/download/desktop-v#{version}/PebbleVault-#{version}.dmg"
   name "PebbleVault"
